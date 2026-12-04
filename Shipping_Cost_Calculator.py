@@ -1,5 +1,4 @@
-# Here is a new update by cncn0069
-# Here is another update by cncn0069
+ # Here is a new update by cncn0069
 
 # Shipping Cost Calculator
 
